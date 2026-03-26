@@ -27,9 +27,3 @@ This project is built using **HTML, CSS, JavaScript**, and **Chart.js** for inte
 
 ---
 
-## 📦 Installation / Usage
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/expense-tracker.git
